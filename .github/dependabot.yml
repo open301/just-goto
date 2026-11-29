@@ -7,7 +7,7 @@ updates:
     cooldown:
       default-days: 3
     groups:
-      safe-updates:
+      safe-updates-cargo:
         patterns:
           - "*"
         update-types:
@@ -21,7 +21,7 @@ updates:
     cooldown:
       default-days: 3
     groups:
-      safe-updates:
+      safe-updates-npm:
         patterns:
           - "*"
         update-types:
