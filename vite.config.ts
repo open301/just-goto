@@ -13,7 +13,7 @@ export default defineConfig({
 	},
 	build: {
 		// Stable names keep the Rust include_bytes! paths explicit. The server disables caching.
-		rollupOptions: {
+		rolldownOptions: {
 			output: { entryFileNames: 'assets/app.js', assetFileNames: 'assets/app.[ext]' },
 		},
 	},
