@@ -201,7 +201,7 @@ fn migrations_create_indexes_on_fresh_and_existing_databases() {
                 [],
             ).unwrap_err();
             assert!(
-                matches!(error, rusqlite::Error::SqliteFailure(failure, _) if failure.extended_code == rusqlite::ffi::SQLITE_CONSTRAINT_UNIQUE)
+                matches!(error, rusqlite::Error::SqliteFailure(failure, _) if failure.extended_code.get() == rusqlite::ffi::SQLITE_CONSTRAINT_UNIQUE)
             );
         }
     }
